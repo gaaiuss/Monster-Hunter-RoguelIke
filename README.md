@@ -1,2 +1,2 @@
-# Monster-Hunter-RoguelIke
-Monster Hunter RoguelIke using Python Pgzero
+# Monster-Hunter-Roguelike
+Monster Hunter Roguelike using Python Pgzero
