@@ -9,6 +9,11 @@ HEIGHT = 800
 # Background
 background = Actor('background')
 
+# Menu
+menu = Actor('menu')
+menu.x = 1200
+menu.y = 800
+
 # Hunter
 hunter = Actor('hunter')
 hunter.x = 600
@@ -81,6 +86,7 @@ def draw():
     zenny_gold.draw()
     enemy.draw()
     hunter.draw()
+    menu.draw()
 
 
 pgzrun.go()
